@@ -7,9 +7,11 @@ The character follows your head, mouth and eyes on your own computer, so there i
 
 ## Try it
 
-You need [Node.js](https://nodejs.org) 22.12 or newer, a webcam and Chrome.
+You need [Node.js](https://nodejs.org) 22.12 or newer, [Git](https://git-scm.com), a webcam and Chrome.
 
 ```sh
+git clone https://github.com/thrishma/character-window.git
+cd character-window
 npm install
 npm run dev
 ```
@@ -28,6 +30,17 @@ cp .env.example .env     # then paste your key after FAL_KEY=
 4. Press **Record**. From 11 seconds in, throw your hands apart fast for the big finish.
 
 Videos are saved to your Downloads folder: the finished one, and a plain webcam copy.
+
+## If something goes wrong
+
+- **"No fal key yet":** the key goes in a file called `.env` in this folder, on the line `FAL_KEY=`, with no spaces.
+- **fal refuses the request:** check that the key is copied whole and that your fal account has credit.
+- **Port 5199 is in use:** the page is already running in another terminal. Close that one, or run
+  `npm run dev -- --port 5200` and open that address.
+- **No webcam:** allow the camera for this page in Chrome, and close other apps that are using it.
+- **The window does not open:** keep both hands in view in good light, touch your fingertips together, then pull apart.
+- **Spider hero looks different from the video:** its picture is not shared here, so it is drawn from the description
+  alone. For a closer match, choose your own picture.
 
 ## Your privacy
 
