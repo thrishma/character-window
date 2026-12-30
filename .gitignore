@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.log
+.DS_Store
+
+# Your fal key
+.env
+.env.*
+!.env.example
+
+# Pictures of characters are other people's artwork: never commit
+public/characters/

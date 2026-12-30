@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Character window</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <div class="stage">
+        <canvas id="picture"></canvas>
+        <button id="camera" class="primary">Turn on webcam</button>
+      </div>
+      <p id="status" role="status">Your webcam stays on this computer until you bring in a character, which sends one photo of you to fal.</p>
+      <div class="controls">
+        <label>Character <select id="character"></select></label>
+        <button id="still" disabled>Bring in the character</button>
+        <button id="record" disabled>Record</button>
+        <span id="spend"></span>
+      </div>
+      <details>
+        <summary>Change what the character looks like</summary>
+        <label class="file">Use a picture of a character <input id="own-picture" type="file" accept="image/*" /></label>
+        <textarea id="prompt" rows="6" maxlength="1200" aria-label="What the character looks like"></textarea>
+        <p>Changes are used the next time you bring one in. The picture is sent to fal too.</p>
+      </details>
+      <details>
+        <summary>Live AI instead (delayed, paid by the second)</summary>
+        <p>The whole body moves with yours, but the screen runs about a second and a half behind you, and your webcam is sent to fal.</p>
+        <button id="live" disabled>Start live AI</button>
+      </details>
+    </main>
+    <video id="webcam" muted playsinline hidden></video>
+    <video id="doom" muted playsinline hidden></video>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
